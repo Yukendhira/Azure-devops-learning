@@ -1,0 +1,19 @@
+Git - distributed version control system 
+
+A powerful tool that keeps track of every changes you make to you files
+
+Local - local in computer 
+Remote - cloud (GitHub)
+
+working directory - The folder where you're working on the project 
+Stage - My changes are ready they can move to next step 
+Local repository - Temporary area where files sit between working directory and repository save.
+
+GitHub - Central online server where the git repositories are managed 
+
+
+git --version - to check whether git is installed and the version 
+
+git config --global user.email "yukendhira17@gmail.com
+
+git clone - 	
