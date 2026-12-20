@@ -1,1 +1,2 @@
-VM Size: Standard_B2s
+VM Size: Standard_D4s_v3
+
